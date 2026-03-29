@@ -1,0 +1,48 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependency folders (if added later)
+vendor/
+node_modules/
+
+# Build and cache artifacts
+.cache/
+coverage/
+dist/
+build/
+
+# PHP server and runtime temp files
+*.pid
+*.seed
+*.pid.lock
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Keep project media and SQL in repo intentionally
+# AutoTown/admin/images/
+# Database/*.sql
